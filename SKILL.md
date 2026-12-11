@@ -191,7 +191,7 @@ source: {本地 srt / OpenSubtitles}
 ## 第五步：自检（必跑，不许跳过）
 
 ```bash
-python3 scripts/validate_cards.py --cards "<csv路径>" --source /tmp/folge.txt --config config.md
+python3 scripts/validate_cards.py   --cards "<cards.json>" --csv "<cards.csv>"   --source /tmp/folge.txt --config config.md
 ```
 
 检查项：

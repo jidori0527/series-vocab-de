@@ -1,0 +1,96 @@
+{
+  "episode": "Die Marmeladenvampire 05",
+  "source": "local srt",
+  "items": [
+    {
+      "lemma": "das Knoblauchwürstchen, die Knoblauchwürstchen",
+      "gloss": "蒜香小香肠",
+      "ipa": "/ˈknoːplaʊxˌvʏʁstçən/",
+      "sentence": "Zu Mittag gibt es Püree mit Knoblauchwürstchen.",
+      "translation": "午饭吃的是土豆泥配蒜香小香肠。",
+      "front": "___ Knoblauchwürstchen (Nom. Pl.) — 冠词？",
+      "back": "die Knoblauchwürstchen · 蒜香小香肠"
+    },
+    {
+      "lemma": "schlechte Laune bekommen",
+      "gloss": "心情变差",
+      "ipa": "",
+      "sentence": "und die bekommen von Knoblauchgeruch schlechte Laune.",
+      "translation": "而他们闻到蒜味就会心情变差。",
+      "front": "schlechte Laune ___ (bekommen/nehmen/machen)?",
+      "back": "bekommen · 心情变差"
+    },
+    {
+      "lemma": "sich wundern",
+      "gloss": "感到奇怪",
+      "ipa": "/zɪç ˈvʊndɐn/",
+      "sentence": "Komisch, Knoblauchwürstchen mögt ihr doch sonst so gern, wundert sich Mama.",
+      "translation": "奇怪，你们平常不是挺爱吃蒜香小香肠的嘛，妈妈纳闷道。",
+      "front": "sich wundern — 3. Person Singular Präsens?",
+      "back": "er/sie wundert sich · 感到奇怪"
+    },
+    {
+      "lemma": "die Leitung, -en",
+      "gloss": "线路；管道",
+      "ipa": "/ˈlaɪtʊŋ/",
+      "sentence": "Er ist oben und prüft die Leitungen.",
+      "translation": "他在楼上检查线路。",
+      "front": "___ Leitung (Nom. Sg.) — 冠词？",
+      "back": "die Leitung · 线路/管道"
+    },
+    {
+      "lemma": "das Erdgeschoss, -e",
+      "gloss": "一楼；底层",
+      "ipa": "/ˈeːɐ̯tɡəˌʃɔs/",
+      "sentence": "Nächste Woche macht er sich ein Erdgeschoss und Keller.",
+      "translation": "下周他要给自己弄一层底楼和地下室。",
+      "front": "___ Erdgeschoss (Nom. Sg.) — 冠词？",
+      "back": "das Erdgeschoss · 一楼/底层"
+    },
+    {
+      "lemma": "die Augen verdrehen",
+      "gloss": "翻白眼",
+      "ipa": "/ˈaʊɡən fɛɐ̯ˈdreːən/",
+      "sentence": "Ganz toll, murmelt Valentin und verdreht die Augen.",
+      "translation": "“真棒”，瓦伦丁嘟囔着翻了个白眼。",
+      "front": "die Augen ___ (verdrehen/drehen)?",
+      "back": "verdrehen · 翻白眼"
+    },
+    {
+      "lemma": "spuken",
+      "gloss": "闹鬼；作祟",
+      "ipa": "/ˈʃpuːkn̩/",
+      "sentence": "Franz-Omi muss uns unbedingt beim Spuken helfen,",
+      "translation": "弗朗茨奶奶一定得帮我们闹鬼，",
+      "front": "spuken — 3. Person Singular Präsens?",
+      "back": "es spukt · 闹鬼作祟"
+    },
+    {
+      "lemma": "schleichen",
+      "gloss": "悄悄走；溜",
+      "ipa": "/ˈʃlaɪçn̩/",
+      "sentence": "Gleich nach dem Abwasch schleichen die Kinder",
+      "translation": "一洗完碗，孩子们就溜走了",
+      "front": "schleichen — 3. Person Singular Präsens?",
+      "back": "er/sie schleicht · schlich · ist geschlichen"
+    },
+    {
+      "lemma": "die Tapetentür, -en",
+      "gloss": "墙纸暗门",
+      "ipa": "/taˈpeːtn̩ˌtyːɐ̯/",
+      "sentence": "durch den Geheimgang hinter der Tapetentür.",
+      "translation": "穿过墙纸暗门后的暗道。",
+      "front": "___ Tapetentür (Nom. Sg.) — 冠词？",
+      "back": "die Tapetentür · 墙纸暗门"
+    },
+    {
+      "lemma": "hocken",
+      "gloss": "蹲着；蜷坐",
+      "ipa": "/ˈhɔkn̩/",
+      "sentence": "Sie hocken zwischen hohen Marmeladenglasregalen",
+      "translation": "他们蹲在高高的果酱罐架子之间",
+      "front": "hocken — 3. Person Plural Präsens?",
+      "back": "sie hocken · hockte · hat gehockt"
+    }
+  ]
+}
